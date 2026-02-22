@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robert | 程序员 · 生活家</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="profile">
+                <div class="avatar">
+                    <span>R</span>
+                </div>
+                <h1 class="name">Robert</h1>
+                <p class="tagline">程序员 · 北邮本硕 · 信息与计算机</p>
+                <p class="bio">80后，在代码与诗意之间寻找平衡</p>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="nav">
+            <a href="posts/life/index.html" class="nav-item">
+                <span class="nav-icon">🍃</span>
+                <span class="nav-title">人生</span>
+                <span class="nav-desc">生活体悟</span>
+            </a>
+            <a href="posts/music/index.html" class="nav-item">
+                <span class="nav-icon">🎵</span>
+                <span class="nav-title">兴趣</span>
+                <span class="nav-desc">音乐</span>
+            </a>
+            <a href="posts/tech/index.html" class="nav-item">
+                <span class="nav-icon">💻</span>
+                <span class="nav-title">专业</span>
+                <span class="nav-desc">计算机 · AI</span>
+            </a>
+            <a href="posts/literature/index.html" class="nav-item">
+                <span class="nav-icon">📜</span>
+                <span class="nav-title">文学</span>
+                <span class="nav-desc">诗词</span>
+            </a>
+        </nav>
+
+        <!-- Recent Posts Preview -->
+        <section class="recent-posts">
+            <h2 class="section-title">最新文章</h2>
+            <div class="posts-list">
+                <article class="post-card">
+                    <div class="post-meta">
+                        <span class="post-category tech">专业</span>
+                        <time class="post-date">2026-02-22</time>
+                    </div>
+                    <h3 class="post-title">
+                        <a href="posts/tech/agent-design-patterns.html">智能体设计模式资料汇总</a>
+                    </h3>
+                    <p class="post-excerpt">Google 及相关高质量智能体设计模式资料整理，包含 ReAct、CoT、Multi-Agent 等核心模式...</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2026 Robert. All rights reserved.</p>
+            <p class="footer-quote">"代码如诗，诗意人生"</p>
+        </footer>
+    </div>
+
+    <script>
+        // Simple fade-in animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('.nav-item, .post-card');
+            elements.forEach((el, index) => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                    el.style.opacity = '1';
+                    el.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        });
+    </script>
+</body>
+</html>
